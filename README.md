@@ -2,7 +2,7 @@
 
 Turns a stream benthos count sheet into a Family Biotic Index (FBI), %EPT, EPT richness and Shannon diversity, with a map and a draft report in English or Chinese. It runs in the browser; count data is not uploaded.
 
-[中文说明](#中文说明)
+**[Open the live demo](https://yiri-start.github.io/benthic-biomonitoring-ai/)** · [中文说明](#中文说明)
 
 ![Four demo stream samples compared by index](docs/images/compare.png)
 
@@ -22,7 +22,7 @@ It also:
 
 ## Use it
 
-Download the repository and open `index.html`; there is nothing to install. The map background needs an internet connection.
+Open the [live demo](https://yiri-start.github.io/benthic-biomonitoring-ai/), or download the repository and open `index.html`; there is nothing to install. The map background needs an internet connection.
 
 Your CSV needs one row per taxon:
 
@@ -53,6 +53,8 @@ Corrections from practitioners are welcome: please [open an issue](https://githu
 [MIT](LICENSE). The map uses [Leaflet](https://leafletjs.com) (BSD 2-Clause, in `vendor/leaflet`) and © OpenStreetMap contributors.
 
 ## 中文说明
+
+**[打开在线演示](https://yiri-start.github.io/benthic-biomonitoring-ai/)**，页面右上角可切换中文。
 
 上传溪流底栖动物计数表，得到科级生物指数（FBI）、%EPT、EPT 科数和 Shannon 多样性，并生成地图和中英文报告草稿。全部在浏览器内运行，计数数据不会上传。
 

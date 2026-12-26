@@ -4,6 +4,7 @@ title: "Benthic Biomonitoring Assistant"
 type: software
 version: 0.2.0
 license: MIT
+url: "https://yiri-start.github.io/benthic-biomonitoring-ai/"
 repository-code: "https://github.com/yiri-start/benthic-biomonitoring-ai"
 authors:
   - alias: yiri-start
