@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it and the method papers listed in docs/METHODS.md."
+title: "Benthic Biomonitoring Assistant"
+type: software
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/yiri-start/benthic-biomonitoring-ai"
+authors:
+  - alias: yiri-start
