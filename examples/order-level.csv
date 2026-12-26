@@ -1,0 +1,39 @@
+site,date,lat,lng,taxon,count
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Ephemeroptera,96
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Plecoptera,44
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Trichoptera,50
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Chironomidae,14
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Tipulidae,6
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Coleoptera,12
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Amphipoda,18
+REF-01 Headwater reference,2026-06-14,43.85,-80.05,Turbellaria,4
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Ephemeroptera,61
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Plecoptera,3
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Trichoptera,48
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Chironomidae,46
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Simuliidae,17
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Coleoptera,8
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Amphipoda,26
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Isopoda,12
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Gastropoda,16
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Bivalvia,11
+AGR-02 Agricultural reach,2026-06-15,43.72,-79.92,Oligochaeta,19
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Ephemeroptera,20
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Trichoptera,13
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Chironomidae,88
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Simuliidae,6
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Isopoda,24
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Gastropoda,21
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Bivalvia,14
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Oligochaeta,57
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Hirudinea,8
+URB-03 Urban stormwater,2026-06-16,43.55,-79.62,Amphipoda,9
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Ephemeroptera,55
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Plecoptera,10
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Trichoptera,37
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Chironomidae,24
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Tipulidae,5
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Coleoptera,15
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Amphipoda,21
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Gastropoda,4
+RES-04 Restored reach (yr 3),2026-06-17,43.62,-79.78,Oligochaeta,7
