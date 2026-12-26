@@ -20,7 +20,7 @@ The table is in [`js/taxa.js`](../js/taxa.js), and the page shows the source of 
 
 - **Main source:** Table 2 of Mandaville (2002) [5], which compiles Hilsenhoff (1988), Plafkin et al. (1989), Bode et al. (1996) and Hauer & Lamberti (1996). That table gives one source line for all values, so a value cannot be traced to a single one of the four.
 - **Group values:** a few families missing from that table carry the value it prints for the group they belong to, such as Naididae using the Oligochaeta value. Each is labelled.
-- **US EPA RBP Appendix B [6]:** Tubificidae, Planorbidae, Hirudinea, Erpobdellidae and Glossiphoniidae. That appendix lists values from several US regions, and they do not always agree.
+- **US EPA RBP Appendix B [6]:** Tubificidae, Enchytraeidae, Planorbidae, Hirudinea, Erpobdellidae and Glossiphoniidae. That appendix lists values from several US regions, and they do not always agree.
 - **No value:** recognised families without a value in these sources count toward richness and %EPT, but not toward the FBI.
 
 Hilsenhoff built the index for arthropods. Worms, snails, clams and leeches were added in later versions, so scores from samples rich in them are not strictly comparable with his original index.

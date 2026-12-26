@@ -114,3 +114,9 @@ test("reports and the metrics table have no gaps in either language", () => {
     rows.forEach((r) => assert.equal(r.length, rows[0].length));
   }
 });
+
+test("group names exported by the OBBN database are recognised", () => {
+  const pairs = {"Oligochaetous Clitellata": "Oligochaeta", "Pisidiidae/Sphaeriidae": "Sphaeriidae", "Hydrachnidia/Acari": "Acariformes",
+    Nemata: "Nematoda", Platyhelminthes: "Turbellaria", Hygrobatidae: "Acariformes"};
+  for (const [name, expected] of Object.entries(pairs)) assert.equal(lookup(name), expected);
+});

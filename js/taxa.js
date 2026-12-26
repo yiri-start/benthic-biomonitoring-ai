@@ -105,10 +105,12 @@
       ["Lumbriculidae", "Oligochaeta", "Lumbriculid worms", 8, "Value of Oligochaeta"],
       ["Planariidae", "Turbellaria", "Planarian flatworms", 4, "Value of Turbellaria"],
       ["Dugesiidae", "Turbellaria", "Planarian flatworms", 4, "Value of Turbellaria"],
+      ["Crambidae", "Lepidoptera", "Aquatic moths", 5, "Value of Pyralidae, where aquatic crambids were formerly placed"],
       ["Hydridae", "Hydrozoa", "Hydras", 5, "Value of Hydra"]
     ],
     rbp: [
       ["Tubificidae", "Oligochaeta", "Sludge worms", 10, "Now placed in Naididae; kept separate because many count sheets still split it"],
+      ["Enchytraeidae", "Oligochaeta", "Potworms", 10],
       ["Planorbidae", "Gastropoda", "Ramshorn snails", 7],
       ["Hirudinea", "Hirudinea", "Leeches", 10],
       ["Erpobdellidae", "Hirudinea", "Erpobdellid leeches", 8],
@@ -120,6 +122,18 @@
       ["Apataniidae", "Trichoptera", "Early smoky wing sedges"],
       ["Goeridae", "Trichoptera", "Weighted-case caddisflies"],
       ["Dipseudopsidae", "Trichoptera", "Dipseudopsid caddisflies"],
+      ["Beraeidae", "Trichoptera", "Beraeid caddisflies"],
+      ["Arthropleidae", "Ephemeroptera", "Arthropleid mayflies"],
+      ["Belostomatidae", "Hemiptera", "Giant water bugs"],
+      ["Nepidae", "Hemiptera", "Waterscorpions"],
+      ["Pleidae", "Hemiptera", "Pygmy backswimmers"],
+      ["Chrysomelidae", "Coleoptera", "Leaf beetles"],
+      ["Curculionidae", "Coleoptera", "Weevils"],
+      ["Scirtidae", "Coleoptera", "Marsh beetles"],
+      ["Chaoboridae", "Diptera", "Phantom midges"],
+      ["Ptychopteridae", "Diptera", "Phantom crane flies"],
+      ["Tanyderidae", "Diptera", "Primitive crane flies"],
+      ["Pleuroceridae", "Gastropoda", "River snails"],
       ["Dytiscidae", "Coleoptera", "Predaceous diving beetles"],
       ["Gyrinidae", "Coleoptera", "Whirligig beetles"],
       ["Haliplidae", "Coleoptera", "Crawling water beetles"],
@@ -166,10 +180,18 @@
     "pisidiidae": "Sphaeriidae", "sphaeridae": "Sphaeriidae", "potomanthidae": "Potamanthidae",
     "pelecypoda": "Bivalvia", "coelenterata": "Hydrozoa",
     "hydrachnidia": "Acariformes", "hydracarina": "Acariformes", "trombidiformes": "Acariformes",
-    "acari": "Acariformes", "crayfish": "Decapoda",
+    "acari": "Acariformes",
+    /* group names as exported by the OBBN database */
+    "oligochaetous clitellata": "Oligochaeta", "pisidiidae/sphaeriidae": "Sphaeriidae", "hydrachnidia/acari": "Acariformes",
+    "nemata": "Nematoda", "platyhelminthes": "Turbellaria", "cnidaria": "Hydrozoa", "other diptera": "Diptera", "crayfish": "Decapoda",
     "chironomidae (red)": "Chironomidae (blood-red)", "blood-red chironomidae": "Chironomidae (blood-red)",
     "chironomidae (other)": "Chironomidae"
   };
+
+  /* Water mite families all carry the group value, so they are read as Acariformes. */
+  ["Hygrobatidae", "Sperchontidae", "Lebertiidae", "Unionicolidae", "Torrenticolidae", "Mideopsidae", "Hydrachnidae",
+    "Limnesiidae", "Hydrodromidae", "Eylaidae", "Feltriidae", "Aturidae", "Arrenuridae", "Pionidae", "Hydryphantidae", "Oxidae"
+  ].forEach(function (k) { aliases[k.toLowerCase()] = "Acariformes"; });
 
   var TAXA = Object.create(null), INDEX = Object.create(null);
   Object.keys(rows).forEach(function (basis) {
